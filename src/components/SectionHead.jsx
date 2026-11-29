@@ -5,7 +5,9 @@ import { useReveal } from '@/hooks/useReveal';
 // et Contact — surtitre, titre, sous-titre — avec a chaque fois ses
 // propres marges. Trois copies divergent des la premiere retouche ;
 // celle-ci est la seule.
-const SectionHead = ({ eyebrow, icon, title, subtitle, reveal = true }) => {
+// `as="h1"` quand l-en-tete est le titre de la page (Contact, 404) : le style
+// vient de .t-title-1, pas de la balise, donc rien ne change a l-ecran.
+const SectionHead = ({ eyebrow, icon, title, subtitle, reveal = true, as: Heading = 'h2' }) => {
   const revealRef = useReveal();
 
   return (
@@ -16,7 +18,7 @@ const SectionHead = ({ eyebrow, icon, title, subtitle, reveal = true }) => {
           {eyebrow}
         </span>
       )}
-      <h2 className="t-title-1" style={{ marginTop: eyebrow ? 20 : 0 }}>{title}</h2>
+      <Heading className="t-title-1" style={{ marginTop: eyebrow ? 20 : 0 }}>{title}</Heading>
       {subtitle && (
         <p className="t-lead" style={{ marginTop: 14, maxWidth: '34rem' }}>{subtitle}</p>
       )}

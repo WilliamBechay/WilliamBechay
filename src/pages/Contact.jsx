@@ -68,6 +68,7 @@ const Contact = () => {
         <div className="relative z-10 container mx-auto max-w-2xl">
 
           <SectionHead
+            as="h1"
             eyebrow={g('contact.heading', 'Contact')}
             icon={<Mail size={12} />}
             title={g('contact.form.title', 'Get In Touch')}

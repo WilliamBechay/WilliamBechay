@@ -22,6 +22,7 @@ const NotFound = () => {
         <div className="flex flex-col items-center">
           <SectionHead
             reveal={false}
+            as="h1"
             eyebrow="404"
             icon={<Compass size={12} />}
             title={nf.title ?? 'This page does not exist'}
