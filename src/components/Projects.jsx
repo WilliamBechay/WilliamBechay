@@ -4,10 +4,10 @@ import { useReveal } from '@/hooks/useReveal';
 import SectionHead from '@/components/SectionHead';
 import { useLanguage } from '@/components/LanguageProvider';
 import { Sparkles } from 'lucide-react';
-import nexfendImage from '@/assets/nexfend.png';
-import wiibecImage from '@/assets/wiibec.png';
-import mindovestImage from '@/assets/mindo.png';
-import docustratImage from '@/assets/Docustrat.png';
+import nexfendImage from '@/assets/nexfend.webp';
+import wiibecImage from '@/assets/wiibec.webp';
+import mindovestImage from '@/assets/mindo.webp';
+import docustratImage from '@/assets/Docustrat.webp';
 
 const Projects = () => {
   const { translations: t } = useLanguage();
